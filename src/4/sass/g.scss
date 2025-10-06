@@ -1,12 +1,17 @@
 /*! Globals Version 4.6- #{versionStamp}# */
+@use 'fontawesome-free/scss/variables' with (
+  $font-path: '../f',
+);
+
+@use 'fontawesome-free/scss/fontawesome';
+@use 'fontawesome-free/scss/solid';
+@use 'fontawesome-free/scss/brands';
+
 
 @import "partials/base";
 
 /* Third party libraries */
 @import "bootstrap";
-@import "fontawesome";
-@import "solid";
-@import "brands";
 
 /* Get our Bootstrap overrides */
 @import "partials/bootstrap-overrides";

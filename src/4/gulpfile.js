@@ -36,7 +36,7 @@ var sassOptions = {
   includePaths: [
       config.sassPath,
       config.npmPath + '/bootstrap/scss',
-      config.npmPath + '/@fortawesome/fontawesome-free/scss',
+      config.npmPath + '/@fortawesome',
   ],
   precision: 10
 }
@@ -51,7 +51,7 @@ var sassDevOptions = {
   includePaths: [
     config.sassPath,
     config.npmPath + '/bootstrap/scss',
-    config.npmPath + '/@fortawesome/fontawesome-free/scss',
+    config.npmPath + '/@fortawesome',
   ],
   precision: 10
 }
